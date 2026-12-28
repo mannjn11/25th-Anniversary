@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Anniversary, Mumma &amp; Papa</title>
+<meta name="claude:search" content="An anniversary surprise site for Mumma and Papa from their son: an envelope opening, photo album, timeline, letter and gift, shown as eight chapters.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Lora&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body class="dark"><div class="toran" aria-hidden="true"></div>
+
+<section class="on"><div class="env"><div class="seal">M&amp;P</div></div>
+<h2>25th Wedding Anniversary</h2><p class="love">Mumma &amp; Papa</p><p>Your son invites you to a celebration of your marriage.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Secret code" aria-label="Secret code"><p id="hint">Hint: your special date (DDMM)</p>
+<button onclick="if(pin.value=='2912'){royal();music(true);burst(innerWidth/2,innerHeight/2,40)}else hint.textContent='That code didn’t match. Try the anniversary date.'">Open your surprise</button></section>
+
+<section><p>With love and blessings, you are cordially invited to celebrate</p><h1>Happy Anniversary, Mumma &amp; Papa!</h1><p class="love">25 years · 29 December</p><div class="ph arch" data-p="hero">Best couple photo</div>
+<p class="s">To the two people who make my world feel like home.</p></section>
+
+<section><h2>Where it all began</h2><p>Tap or swipe the album to turn the pages.</p><div class="book" id="book"></div><div class="row"><button id="prev">Previous page</button><span id="pn"></span><button id="nx">Next page</button></div></section>
+
+<section><h2>25 years of us</h2><div class="story"><figure class="step"><div class="ph" data-p="new">Just married</div><figcaption><b>Just married</b><br>Two people, one promise, and a whole life ahead.</figcaption></figure><i>❀</i><figure class="step"><div class="ph" data-p="fam">Then came family</div><figcaption><b>Then came family</b><br>The house got louder and the love got bigger.</figcaption></figure><i>❀</i><figure class="step"><div class="ph" data-p="now">Growing older together</div><figcaption><b>Growing older together</b><br>Silver years, and still choosing each other.</figcaption></figure></div></section>
+
+<section><h2>Beautiful places, beautiful us</h2><p>Our little journeys. Swipe any time.</p><div class="film loop" data-g="film"></div></section>
+
+<section><div class="paper">
+<h2>To my favourite two idiots, ❤️</h2><br>
+<p><b>Papa — the craziest and most stubborn.<br>Mumma — the dumbest and most idiotic.</b></p>
+<p>Well… put you two together, and somehow you become the sweetest of all. 😂</p>
+<p>Honestly, I don’t even know how to put it into words, but I’m so thankful to have uhh… <i>you both.</i></p>
+<p>Thank you for being there in my happiest moments and standing beside me in my saddest ones. For putting up with me, understanding me, and making even the most ordinary days feel special.</p>
+<p>You two are my favourite kind of chaos, my safe place, and the reason home feels like home.</p>
+<p>On your anniversary, I just have one little wish: keep being together, keep being crazy, keep annoying each other, and please… stay with me forever, just like you’ve always been. 👉🏻👈🏻</p>
+<p>May you both have countless more years of laughter, happiness, good health, and beautiful memories together.</p>
+<p><b>Happy Anniversary, Mumma &amp; Papa!</b> 🌸</p><p>LOVE UHH BOTH A LOT. ✨🧿🌸</p>
+<p class="s">With all my love,<br>Your slightly annoying but forever grateful son. ❤️</p></div></section>
+
+<section><h2>Mumma and Papa</h2><p>Swipe or tap the top card.</p><div class="deck" data-g="deck"></div></section>
+
+<section><h2>And then there was us</h2><p>My favourite people. Tap any photo.</p><div class="album" data-g="col"></div></section>
+
+<section><h2>All dressed up</h2><p>Drag to spin. Tap to see it big.</p><div class="stage"><div class="ring" data-g="ring"></div></div></section>
+
+<section><h2>One more surprise</h2><p>Scratch the gold to reveal your gift.</p><div class="scratch"><div class="ph" data-p="family" style="height:100%">Family photo</div><canvas id="c" width="300" height="300"></canvas></div><p>The greatest gift is having you both.</p></section>
+
+<section><h2>Little everyday moments</h2><p>Hung up like our best memories.</p><div class="line" data-g="line"></div></section>
+
+<section><h2>Forever together</h2><div class="ph oval" data-p="final">Final couple photo</div>
+<p>Here’s to more laughter, more memories and many more years together.</p><p class="love">Love uhh both a lot ✨🧿🌸</p>
+<button onclick="theEnd()">End</button></section>
+
+<button id="m" aria-label="Play or pause music" onclick="music(!on)"><span>♫</span></button><div class="curtain l"></div><div class="curtain r"></div>
+<nav><button onclick="go(i-1)">Back</button><span id="n"></span><button onclick="go(i+1)">Next</button></nav>
+
+<div id="zoom"><img alt="Enlarged photo"></div>
+<div id="end"><img src="assets/ending.jpg" alt="To my forever favourite idiots: a 25th anniversary message to Papa and Mom"></div>
+<script src="script.js"></script></body></html>
